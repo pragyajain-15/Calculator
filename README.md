@@ -20,20 +20,10 @@ A simple and interactive calculator developed using HTML, CSS, and JavaScript. I
 - CSS3
 - JavaScript
 
+## 🌐 Live Demo
 
-
-## 📂 Project Structure
-
-```text
-Calculator/
-│
-├── index.html
-├── calculator.css
-├── calculator.js
-└── README.md
-```
-
-
+**[Click Here to Use Calculator]**(https://pragyajain-15.github.io/Calculator/)
+Try the calculator directly in your browser!
 
 ## 👩‍💻 Author
 
